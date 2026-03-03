@@ -1,0 +1,40 @@
+## End to end NLP Pipeline
+
+# What is NLP Pipeline?
+NLP is a set of steps followed to build an end to end NLP software
+
+# NLP Software Consists of the Following Steps :
+Data Acquisition
+Text Preparation
+Feature Engineering
+Modelling
+Deployment
+
+# Points to Remember
+It's not universal
+Deep learning pipelines are slightly different 
+Pipeline is non-linear
+
+# Step 1 → Data Acquisition 
+(i) Data available (Table, Database, Less data)
+(ii) Others (Public dataset, Api, pdf, image, audio) 
+(iii) Nobody
+
+# Step 2 → Text Preparation
+(i) CLeaning (html tag cleaning, emoji, spelling cleaning)
+(ii) Basic Preprocessing
+Basic (Tokenization)
+Optimal (stop word removal, stemming, lowecasing, image detection)
+(iii) Advance Preprocessing (pos tagging, parsing)
+
+# Step 3 → Feature Engineering 
+In ML algo feature engineering is needed
+In DL feature Engineering Not needed
+
+# Step 4 → Modelling 
+(i) Heuristic → For small amount of data
+(ii) ML algo → Reasonable amount of data
+(iii) DL →For large amount of data ( Transfer learning best thing)
+(iv) Cloud API
+Then Do Evaluation (Intrinsic , Extrinsic)
+# Step 5 → Then Deployment
